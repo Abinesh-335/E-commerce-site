@@ -1,0 +1,32 @@
+<!--Searching machanism-->
+
+
+
+<input type="text" onkeyup="check(event)"></input>
+<div>
+    <p>One</p>
+    <p>Two</p>
+    <p>Three</p>
+    <p>four</p>
+    <p>Five</p>
+</div>
+
+<script>
+    var enter = ""
+    var contain = document.querySelector("div")
+    var list = contain.querySelectorAll("p")
+
+    function check(event) {
+
+        enter = event.target.value.toUpperCase()
+        for (c = 0; c < list.length; c++) {
+            if (list[c].textContent.toUpperCase().indexOf(enter) < 0) {
+                list[c].style.display = "none"
+            }
+            else {
+                list[c].style.display = "block"
+            }
+        }
+    }
+
+</script>

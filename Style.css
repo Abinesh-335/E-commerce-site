@@ -1,0 +1,285 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    /* box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;*/
+
+}
+
+.fn {
+    font-family: "Englebert", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.nvbar {
+    background-color: black;
+    color: white;
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    text-align: center;
+
+}
+
+.nav_links {
+    display: flex;
+    column-gap: 20px;
+}
+
+.nav_l a {
+    text-decoration: none;
+    cursor: pointer;
+    color: blue;
+}
+
+.nav_l a:hover {
+    text-decoration: underline;
+    color: blue;
+}
+
+.taggle-home {
+    display: none;
+}
+
+/* Side bar Designs*/
+
+.side_nvbar {
+    background-color: black;
+    width: 50%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: -60%;
+    color: white;
+    transition: 1s;
+}
+
+.side_nav_links {
+    margin: 10px;
+}
+
+.side_nav_l {
+    margin: 20px;
+}
+
+.side_nav_l a {
+    text-decoration: none;
+    color: white;
+}
+
+.side_nav_l a:hover {
+    text-decoration: underline;
+}
+
+
+/* header style*/
+
+.Head {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+
+}
+
+.Head button {
+    padding: 10px 5px 10px 5px;
+    color: rgb(248, 248, 248);
+    background-color: black;
+    margin-top: 10px;
+}
+
+
+/*Services area*/
+
+.Services {
+    margin: 5px 10px 5px 10px;
+}
+
+.service-2 {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    align-items: center;
+}
+
+.service-2 div {
+    background-color: rgb(163, 209, 194);
+    border-radius: 10px;
+    padding: 10px;
+}
+
+
+/* New Arriaval*/
+
+.Newarrival-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.New_arrival {
+    position: relative;
+}
+
+.New_arrival button {
+
+    padding: 10px 8px 10px 8px;
+    background-color: rgb(223, 167, 213);
+    color: black;
+    border-radius: 20px;
+    border: none;
+    position: absolute;
+    left: 50px;
+    top: 150px;
+
+}
+
+
+/* News Letter*/
+
+.News_letter {
+    text-align: center;
+}
+
+.N1 {
+    margin-top: 40px;
+
+    padding: 10px;
+}
+
+.News_letter input {
+    width: 50%;
+    height: 30px;
+    margin: 20px;
+    border: solid black;
+}
+
+.News_letter button {
+    background-color: black;
+    color: white;
+    border-radius: 20px;
+    padding: 10px 10px 10px 10px;
+    margin-bottom: 20px;
+}
+
+/*Footer*/
+.footer {
+    background-color: black;
+    color: white;
+    padding: 20px 0px 20px 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+
+
+/* Coolection page style*/
+.search_area {
+    margin-top: 20px;
+}
+
+.search {
+    padding: 10px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    border: solid black;
+    width: 80%;
+    height: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    border-radius: 20px;
+}
+
+.search input {
+
+    border: none;
+    background-color: transparent;
+    width: 90%;
+}
+
+.search input:focus {
+    outline: none
+}
+
+.product {
+    display: flex;
+    flex-basis: 20%;
+    gap: 20px;
+    padding: 10px;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+.collection {
+    flex-basis: 20%;
+    text-align: center;
+}
+
+.collection img {
+    border-radius: 20px;
+}
+
+/* Contact page*/
+
+.contact-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0px;
+    margin: 0px;
+
+}
+
+.contact {
+    position: relative;
+    padding: 0px;
+    margin: 0px;
+    
+    
+    
+
+}
+
+.contact1 {
+    position: absolute;
+    left: 300px;
+    top: 200px;
+    color: black;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+
+.contact img {
+    width: 1500px;
+    height: 600px;
+    opacity: 0.7;
+    display: flex;
+
+}
+
+
+
+
+
+
+/* Media Queries*/
+@media screen and (max-width:494px) {
+    .taggle-home {
+        display: block;
+    }
+
+    .nav_links {
+        display: none;
+    }
+
+    .service-2 {
+        flex-direction: column;
+    }
+
+}
